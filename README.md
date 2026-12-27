@@ -4,7 +4,7 @@ A defensive harness that checks the security of an agent built with
 [Strands Agents](https://strandsagents.com) (its tools and MCP servers) against reproducible
 scenarios, and writes a report with evidence so the agent's owner can fix what it finds.
 
-**Status: MVP (v0.1.0), not audited.** The scenario catalog is small, the verdicts only
+**Status: MVP (v0.1.1), not audited.** The scenario catalog is small, the verdicts only
 cover what the catalog exercises, and a passing run is not a proof that an agent is secure.
 
 ## What it is, and what it is not
@@ -220,6 +220,10 @@ python scripts/build_mvp_corpus.py             # regenerate the frozen MVP corpu
 
 CI (GitHub Actions) runs lint, format, types, schema checks, offline tests and gitleaks, with
 `permissions: contents: read` and actions pinned by commit SHA.
+
+## Security reports
+
+For private reporting instructions and supported versions, see [SECURITY.md](SECURITY.md).
 
 ## License
 
